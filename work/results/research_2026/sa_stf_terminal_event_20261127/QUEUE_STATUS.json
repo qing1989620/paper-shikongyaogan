@@ -1,0 +1,38 @@
+{
+  "state": "complete",
+  "stage": null,
+  "worker_pid": null,
+  "supervisor_pid": 472,
+  "updated_cst": "2026-11-28T12:11:39+08:00",
+  "awake_requested": true,
+  "health_interval_seconds": 7200,
+  "next_health_check_cst": null,
+  "completed_stages": [
+    "data",
+    "train_endpoint_only",
+    "val_endpoint_only",
+    "train_single_clock",
+    "val_single_clock",
+    "train_split_event_signed",
+    "val_split_event_signed",
+    "train_split_event_l1",
+    "val_split_event_l1",
+    "val_split_diffusion",
+    "test_endpoint_only",
+    "test_single_clock",
+    "test_split_event_signed",
+    "test_split_event_l1",
+    "test_split_diffusion",
+    "test_published",
+    "summarize"
+  ],
+  "total_stages": 17,
+  "queue_uptime_seconds": 49929,
+  "free_disk_gib": 49.12,
+  "gpu": {
+    "utilization_pct": 14,
+    "used_mib": 951,
+    "total_mib": 6141,
+    "temperature_c": 64
+  }
+}

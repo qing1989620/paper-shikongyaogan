@@ -1,0 +1,34 @@
+{
+  "split": "val",
+  "scope": "pilot",
+  "modes": [
+    "full",
+    "deep_off",
+    "decoder_off",
+    "terminal_amplitude",
+    "terminal_shifted"
+  ],
+  "draws": [
+    0
+  ],
+  "checkpoint_sha256": "26e5a0080bc8af36cc998f10f7e9a0e8263db56f50a0d94159fa356bf62ff699",
+  "script_sha256": "bd099f1e0b2914ae5dcec2e91a9542a5ca637f9d582fb50ab48441fd7b1a7b2d",
+  "keys": [
+    "LGC/val/val_r0256_c0512",
+    "LGC/val/val_r0512_c2816",
+    "LGC/val/val_r1280_c0512",
+    "LGC/val/val_r1280_c0256",
+    "CIA/val/val0_r0768_c1280",
+    "CIA/val/val0_r0768_c1024",
+    "CIA/val/val0_r0768_c0768",
+    "CIA/val/val0_r1536_c0512",
+    "CIA/val/val1_r1536_c0256",
+    "CIA/val/val1_r0512_c0256",
+    "CIA/val/val1_r0256_c1280",
+    "CIA/val/val1_r1024_c0256",
+    "CIA/val/val2_r1536_c0256",
+    "CIA/val/val2_r1536_c0512",
+    "CIA/val/val2_r1024_c0768",
+    "CIA/val/val2_r1024_c1024"
+  ]
+}

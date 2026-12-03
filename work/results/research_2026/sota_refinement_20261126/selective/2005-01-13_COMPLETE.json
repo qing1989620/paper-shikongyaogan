@@ -1,0 +1,18 @@
+{
+  "cases": 120,
+  "nfe": 50,
+  "modes": [
+    "original",
+    "detail_only",
+    "transient_mean",
+    "transient_detail",
+    "transient_displaced",
+    "stable_anchor_detail",
+    "combined"
+  ],
+  "native_protocol_sha256": "c1867f8be506215b4a5f07e0050dd4e8e1950464b3fcacb26c9be3e569507c7a",
+  "max_equal_mean_difference": 5.364418029785156e-07,
+  "per_patch_sha256": "835169fa92962be0e1f10e56aed7af397174a191c3b6f20ec32048dc3e616f3b",
+  "code_sha256": "0191c0a79a12d627faf2106e252ae6d0d5bed8f7aee116872c51b4df53cb48b5",
+  "refinement_sha256": "fc21a999bee04b298e9688683d1c542dfe74b069c5fab3b53f01c7082ca6165a"
+}

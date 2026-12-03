@@ -1,0 +1,12 @@
+{
+  "arm": "full",
+  "epoch": 12,
+  "epochs": 12,
+  "tiles_seen_this_epoch": 1494,
+  "tiles_per_epoch": 1494,
+  "optimizer_updates": 4488,
+  "mean_loss": 0.0509501496152865,
+  "peak_allocated_mib": 2060.93701171875,
+  "elapsed_s_this_process": 6194.250000000004,
+  "updated_cst": "2026-11-27T04:47:04.370308+08:00"
+}

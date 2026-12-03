@@ -1,0 +1,14 @@
+{
+  "state": "complete",
+  "method": "i07_covariance",
+  "seed": 42,
+  "epochs": 40,
+  "pid": 20968,
+  "epoch": 40,
+  "batch": 1200,
+  "total_batches": 1200,
+  "updated_cst": "2026-11-22T19:29:47.543751+08:00",
+  "loss": 0.015052855911975105,
+  "val_rmse": 0.026728871410402158,
+  "best_rmse": 0.025494152633473276
+}

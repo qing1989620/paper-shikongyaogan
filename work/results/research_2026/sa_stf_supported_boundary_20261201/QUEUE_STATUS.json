@@ -1,0 +1,33 @@
+{
+  "state": "complete",
+  "stage": null,
+  "worker_pid": null,
+  "supervisor_pid": 26924,
+  "updated_cst": "2026-12-01T15:48:44+08:00",
+  "awake_requested": true,
+  "health_interval_seconds": 7200,
+  "next_health_check_cst": null,
+  "completed_stages": [
+    "data",
+    "preflight_cross_cell",
+    "preflight_within_cell",
+    "train_cross_cell",
+    "val_cross_cell",
+    "train_within_cell",
+    "val_within_cell",
+    "calibrate",
+    "intervene_v4_1",
+    "test_cross_cell",
+    "test_within_cell",
+    "summarize"
+  ],
+  "total_stages": 12,
+  "queue_uptime_seconds": 54767,
+  "free_disk_gib": 38.06,
+  "gpu": {
+    "utilization_pct": 4,
+    "used_mib": 886,
+    "total_mib": 6141,
+    "temperature_c": 63
+  }
+}

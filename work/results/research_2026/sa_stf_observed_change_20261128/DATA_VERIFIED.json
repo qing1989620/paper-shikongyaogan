@@ -1,0 +1,48 @@
+{
+  "config_sha256": "9d4ecefd803900c2ba6c778bd406358333e0dfb9ae15a7724b8ee82be3e577c3",
+  "manifests_sha256": {
+    "docs/audit/dataset_manifest.csv": "e05c5848dcdf47d9ae677bc4b0a90de773e0e51e65989f58351bdde5f8eb0b3b",
+    "work/configs/screening_2026/manifest_cia_frozen.csv": "8af884576a57cc14fa56127156c27e1f7fd2b9a79dcafdc94c3458025cedca4d",
+    "work/configs/screening_2026/manifest_lgc_frozen.csv": "2738a2a3ec26388d1bb2887db86d41e3b24ce7b3fecb89578938428a79a60e49"
+  },
+  "code_sha256": {
+    "scripts/run_sa_stf_training_benchmark.py": "c0b42b01a6ca6118d7006e96880e63240f212116233e376b6a79eba1d5937e66",
+    "work/tools/sa_stf_training_framework.py": "331cd4e44e381dc1c99d6f28d8943ccda1606073e302e04482bc49e2a86c7a94",
+    "work/tools/sa_stf_counterfactual.py": "851c0f94d0b88f5ff5eed856033893c54948010c5d5b512fa24110b857c77cc5",
+    "work/tools/train_research_2026.py": "2abb9e37f219bdea7ea8154789b68d3fc985549a40f190784a3ef5b7b0b6f134",
+    "work/tools/benchmark_metrics.py": "10e3e62a9a9c2cd4b4cd7a8abdc6f75944679ac03226ac9cff71e87efd5e3afd",
+    "scripts/run_flood_diagnostics.py": "a50c93142edf320c8f94e7ffd5208f1bedbebcbb10396e1d2edac344644307c0",
+    "work/repos/SA-STF/Diffusion/Model.py": "17a33607ebdc97a5e05016c3f0411f50ef8706eee86298c754d092bab2a8fa3b",
+    "work/repos/SA-STF/Diffusion/diffusion_res.py": "26086206238e5b05ff2053c76a5b981a28605ed37b00023bf010797df168f9e6",
+    "work/repos/SA-STF/Diffusion/loss_perceptual.py": "37e462dd5f9d35129421a24951769ef3331a3d6fe18fada37c161427bdbf5bc5",
+    "scripts/run_sa_stf_observed_change.py": "e3715cd37ef54771239ed18b9de1ea5fce1b9e3e96dc177793dcf97db410cb55",
+    "scripts/check_sa_stf_observed_change.py": "1ef6a240ed6fa53abd95859f12c1aaa4c080dcafd9af6854e64d7ba2c953d35d",
+    "scripts/sa_stf_observed_change.py": "1fb3103a0be284642f58148ac14da07580e9cd29e36126f39aef4db49dbeb444",
+    "scripts/score_sa_stf_observed_change.py": "a96181d0033973bd7e4ef84f24f5e86eed39c5f108623a67839f7bafc0840a13",
+    "scripts/sa_stf_terminal_event.py": "73bd02913fc88e817344bad04942a59dd7fe05ece54e452ea98931367c782b56",
+    "scripts/run_sa_stf_terminal_event.py": "0921f51dffa360fd5f3cb9e6b3ec47ae3284bd138f10e8936a378a5fb745a1e1",
+    "scripts/run_sa_stf_training_queue.py": "5ea3525a6affe2e91d144848fcf6dce8c9b6c391c18a3ffb35d328063f736c8f",
+    "scripts/evaluate_sa_stf_refinement.py": "f2c490df6e8412a650bfa4753a5f55d897dea3152d581779d467e24c4e63235e",
+    "scripts/train_sa_stf_counterfactual.py": "972fed3a5e132bea404315dd36393d027b7863d6e63d036102fa2d608414ab21",
+    "scripts/research_runtime.py": "0cc278442084b33c054f453058d33575af98c757293c5b3669f43427956890d0"
+  },
+  "vgg_sha256": "6c64b3138f2f4fcb3bcc4cafde11619c4f440eb1631787e93a682fd88305888a",
+  "torch": "2.5.1+cu121",
+  "numpy": "2.2.6",
+  "plan_sha256": "6a42d162da24c948758124d3e542c980c18cf90d9861340f22fe88aecafa3884",
+  "plan_version": "v4.1",
+  "author_commit": "34b139741009da2a407b7fc3f84b901fad29242d",
+  "counts": {
+    "LGC": {
+      "train": 1200,
+      "val": 120,
+      "test": 120
+    },
+    "CIA": {
+      "train": 294,
+      "val": 126,
+      "test": 168
+    }
+  },
+  "patches": 2028
+}

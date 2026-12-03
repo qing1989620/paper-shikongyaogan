@@ -1,0 +1,26 @@
+{
+  "protocol_id": "sa_stf_observation_interval_v4_3",
+  "study": "development_retest_on_previously_viewed_dates",
+  "seed": 42,
+  "primary_comparison": [
+    "native",
+    "cell_interval"
+  ],
+  "metric_counts": {
+    "improved": 6,
+    "declined": 12,
+    "equal": 0,
+    "undefined": 0
+  },
+  "acceptance": "not_passed",
+  "baseline_evaluation": "replayed_on_same_host",
+  "completed_cst": "2026-12-03T22:23:28.151267+08:00",
+  "reports_sha256": {
+    "summary.csv": "d3a92d3b06cb8ba4a7766b6b95fb19e3ee8f3fb75f0646cb7ea6693914b1e0d0",
+    "comparisons.csv": "86203f6f367e4e5c90888ef0018691c6357e94d29e643fd7b4d4fc8c0e139214",
+    "observation_by_date.csv": "63e1dd7c79829eafc59e02c8be6142cf2a7695f440a3504135d86330ab66eb72",
+    "interventions.csv": "013f53d56bcb18eab93a1eb4ccbac5b31d2f555422157f6d91a3bed7eaa66fa6",
+    "failure_cases.csv": "7ca1666236ef0af220343eaf694b630cab63cec61b6d82b16d534933d08a9b21",
+    "resources.csv": "0f4a773d1fa580176bbf52eb13dfe0f9b45e0069dfbc3ec0d909303f5a57d8bc"
+  }
+}

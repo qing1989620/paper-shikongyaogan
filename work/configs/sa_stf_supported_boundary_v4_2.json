@@ -1,0 +1,31 @@
+{
+  "protocol_id": "sa_stf_supported_boundary_v4_2",
+  "plan_version": "v4.2",
+  "base_config": "work/configs/sa_stf_observed_change_v4_1.json",
+  "reference_run": "work/results/research_2026/sa_stf_observed_change_20261128",
+  "archive_receipt": "archive/snapshots/2026-12-01_sa_stf_v4_1/ARCHIVE_COMPLETE.json",
+  "pilot": "work/results/research_2026/sa_stf_supported_boundary_20261201/pilot_fp64",
+  "arms": [
+    "cross_cell",
+    "within_cell"
+  ],
+  "main_comparison": [
+    "native",
+    "cross_cell"
+  ],
+  "attribution_comparisons": [
+    [
+      "native_event",
+      "cross_cell"
+    ],
+    [
+      "observed_change",
+      "cross_cell"
+    ],
+    [
+      "within_cell",
+      "cross_cell"
+    ]
+  ],
+  "study": "development_retest_on_previously_viewed_dates"
+}

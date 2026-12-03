@@ -1,0 +1,9 @@
+{
+  "completed_steps": 512,
+  "total_denoiser_calls": 576,
+  "checkpoint_sha256": "3bef150f91e10a4cc40940a9669185099a14da071de0c3368825007459ac07cb",
+  "protocol_sha256": "28ebf888b3e3ff2368e5fbe05786de5a741aeabd41b97849dcc04700178f4aa1",
+  "training_sha256": "399a8fef3bf976ea43c3829b4467c97dbdb63142163369480111541e394fed73",
+  "max_allocated_mib": 2287.22705078125,
+  "last_segment_elapsed_seconds": 135.03099999999904
+}

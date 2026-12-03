@@ -1,0 +1,67 @@
+{
+  "scope": "fixed-checkpoint interventions on exposed LGC development validation",
+  "training": false,
+  "checkpoint_seed": 42,
+  "checkpoint_epoch": 32,
+  "checkpoint_epochs_by_model": {
+    "base": 32,
+    "i10_unmixing": 32
+  },
+  "n_patches": 120,
+  "noise_repeats": 3,
+  "sampler_steps": 1,
+  "pytorch": "2.5.1+cu121",
+  "device": "cuda",
+  "manifest_sha256": "2738a2a3ec26388d1bb2887db86d41e3b24ce7b3fecb89578938428a79a60e49",
+  "checkpoint_sha256": {
+    "base": "27f34bc6103417a0d3ef19911dbb1d1116b67ebc3b50f288539ca2c7e05c7e8a",
+    "i10_unmixing": "d118d2ad159b1852bf13da61e5e7f7f7dc720730ffa26e99cb7e90bb16d1861a"
+  },
+  "results": [
+    {
+      "mode": "base",
+      "rmse": 0.02508021530488299,
+      "sam_rad": 0.08987131295340631,
+      "ssim": 0.9387805084272933,
+      "ergas": 1.0701139982675831,
+      "cc": 0.8295140560682457,
+      "rmse_minus_i10_full": 0.0008467281547685464
+    },
+    {
+      "mode": "i10_full",
+      "rmse": 0.024233487150114443,
+      "sam_rad": 0.0866673759430083,
+      "ssim": 0.9386452704335672,
+      "ergas": 1.0281476036926347,
+      "cc": 0.8288196669772492,
+      "rmse_minus_i10_full": 0.0
+    },
+    {
+      "mode": "i10_no_coarse_delta",
+      "rmse": 0.024233487129418387,
+      "sam_rad": 0.08666737636556869,
+      "ssim": 0.9386452703658945,
+      "ergas": 1.0281476006363242,
+      "cc": 0.8288196669999999,
+      "rmse_minus_i10_full": -2.06960572136773e-11
+    },
+    {
+      "mode": "i10_shuffle_coarse_delta",
+      "rmse": 0.024233487139766415,
+      "sam_rad": 0.0866673764416302,
+      "ssim": 0.9386452703021821,
+      "ergas": 1.0281476021717153,
+      "cc": 0.8288196669539627,
+      "rmse_minus_i10_full": -1.034802860683865e-11
+    },
+    {
+      "mode": "i10_no_injection",
+      "rmse": 0.025313276362915835,
+      "sam_rad": 0.09018825307792332,
+      "ssim": 0.9360566223588765,
+      "ergas": 1.0944308670406895,
+      "cc": 0.8279764391322617,
+      "rmse_minus_i10_full": 0.0010797892128013903
+    }
+  ]
+}

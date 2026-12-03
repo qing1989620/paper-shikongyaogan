@@ -1,0 +1,12 @@
+{
+  "arm": "within_cell",
+  "epoch": 40,
+  "epochs": 40,
+  "tiles_seen_this_epoch": 1494,
+  "tiles_per_epoch": 1494,
+  "optimizer_updates": 14960,
+  "mean_loss": 0.024649103205785693,
+  "peak_allocated_mib": 2052.47314453125,
+  "elapsed_s_this_process": 21249.093999999983,
+  "updated_cst": "2026-12-01T12:53:16.265376+08:00"
+}

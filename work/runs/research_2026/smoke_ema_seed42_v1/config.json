@@ -1,0 +1,37 @@
+{
+  "method": "i14_masked_ema",
+  "dataset": "LGC",
+  "epochs": 1,
+  "phase": "smoke",
+  "seed": 42,
+  "lr": 5e-05,
+  "accum": 2,
+  "out": "work\\runs\\research_2026\\smoke_ema_seed42_v1",
+  "warmstart": "work\\runs\\base\\best.pth",
+  "resume": false,
+  "limit": 4,
+  "val_limit": 2,
+  "time_cst": "2026-11-19T00:41:31.446204+08:00",
+  "device": "cuda",
+  "warmstart_metadata": {
+    "val_rmse": 0.048101064914434465,
+    "epoch": 18,
+    "variant": "base",
+    "protocol": "BSQ dual-anchor 6-input"
+  },
+  "warmstart_sha256": "cde34c70a45e8252a695c65de09ed38c41bcaa3c53ab69de4f2546ac87f7a1b3",
+  "manifest_path": "docs\\audit\\dataset_manifest.csv",
+  "manifest_sha256": "dad8e3d53bef8dbfc51b2228c039ad1ea17e32b40cac3fe0b4a727bf9920dd9a",
+  "code_sha256": {
+    "work\\tools\\train_research_2026.py": "bd2f86891f4fca2feed8d424d8e3d43e8b94777436558bd15a2ecc2430c7c2c6",
+    "work\\tools\\research_methods_2026.py": "4ff5d7ae108b4ad3b31fa578eeb2dcfd96ff00233f6666b3ceda653f6396a0dc",
+    "work\\tools\\benchmark_metrics.py": "10e3e62a9a9c2cd4b4cd7a8abdc6f75944679ac03226ac9cff71e87efd5e3afd",
+    "work\\repos\\STF\\src\\model\\stfdiff\\model6\\bi_pred_resnet.py": "e628ff755eeddc9e72494c800f54544526680ec78b6ca0dd58c798ce90462363"
+  },
+  "train_patches": 4,
+  "val_patches": 2,
+  "validation_repeats": 3,
+  "parameters": 7500070,
+  "max_updates_per_epoch": 2,
+  "metric_version": "reflectance_v1"
+}

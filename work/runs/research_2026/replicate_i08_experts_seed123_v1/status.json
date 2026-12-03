@@ -1,0 +1,14 @@
+{
+  "state": "complete",
+  "method": "i08_experts",
+  "seed": 123,
+  "epochs": 40,
+  "pid": 36876,
+  "epoch": 40,
+  "batch": 1200,
+  "total_batches": 1200,
+  "updated_cst": "2026-11-25T07:29:18.722645+08:00",
+  "loss": 0.015423987184573586,
+  "val_rmse": 0.027500448075847492,
+  "best_rmse": 0.025344771286472677
+}

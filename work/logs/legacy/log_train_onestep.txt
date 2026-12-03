@@ -1,0 +1,33 @@
+device=cuda variant=onestep
+train=1200 val=120
+work/tools/train_stfdiff.py:139: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = torch.cuda.amp.GradScaler(enabled=False)
+ep 001 loss 0.0817 val 0.07222 gn 2.561 lr 2.00e-04 151s
+ep 002 loss 0.0381 val 0.05939 gn 1.012 lr 1.99e-04 150s
+ep 003 loss 0.0334 val 0.06117 gn 2.140 lr 1.98e-04 150s
+ep 004 loss 0.0308 val 0.06439 gn 1.971 lr 1.96e-04 151s
+ep 005 loss 0.0287 val 0.05778 gn 1.867 lr 1.93e-04 150s
+ep 006 loss 0.0270 val 0.05670 gn 0.483 lr 1.90e-04 150s
+ep 007 loss 0.0263 val 0.06537 gn 1.020 lr 1.86e-04 149s
+ep 008 loss 0.0256 val 0.06258 gn 1.321 lr 1.82e-04 151s
+ep 009 loss 0.0248 val 0.05541 gn 1.380 lr 1.77e-04 150s
+ep 010 loss 0.0239 val 0.06055 gn 0.907 lr 1.72e-04 151s
+ep 011 loss 0.0233 val 0.05390 gn 1.334 lr 1.66e-04 151s
+ep 012 loss 0.0230 val 0.05899 gn 0.903 lr 1.60e-04 150s
+ep 013 loss 0.0224 val 0.05732 gn 0.663 lr 1.54e-04 150s
+ep 014 loss 0.0218 val 0.05802 gn 0.952 lr 1.47e-04 151s
+ep 015 loss 0.0215 val 0.05648 gn 0.712 lr 1.40e-04 150s
+ep 016 loss 0.0208 val 0.05441 gn 1.343 lr 1.32e-04 150s
+ep 017 loss 0.0205 val 0.06000 gn 0.656 lr 1.25e-04 193s
+ep 018 loss 0.0202 val 0.06247 gn 1.038 lr 1.17e-04 202s
+ep 019 loss 0.0197 val 0.05406 gn 0.840 lr 1.09e-04 186s
+ep 020 loss 0.0193 val 0.05387 gn 0.702 lr 1.01e-04 151s
+ep 021 loss 0.0190 val 0.05510 gn 0.610 lr 9.34e-05 155s
+ep 022 loss 0.0188 val 0.05642 gn 0.497 lr 8.55e-05 155s
+ep 023 loss 0.0184 val 0.05673 gn 0.943 lr 7.77e-05 155s
+ep 024 loss 0.0181 val 0.05339 gn 0.684 lr 7.01e-05 155s
+ep 025 loss 0.0177 val 0.05775 gn 0.680 lr 6.26e-05 155s
+ep 026 loss 0.0175 val 0.05481 gn 0.768 lr 5.54e-05 155s
+ep 027 loss 0.0173 val 0.05558 gn 0.598 lr 4.85e-05 154s
+ep 028 loss 0.0170 val 0.05541 gn 0.485 lr 4.19e-05 154s
+ep 029 loss 0.0167 val 0.05556 gn 0.514 lr 3.56e-05 154s

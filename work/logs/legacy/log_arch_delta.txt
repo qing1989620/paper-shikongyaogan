@@ -1,0 +1,45 @@
+device=cuda variant=arch_delta arch=delta
+train=1200 val=120
+work/tools/train_stfdiff.py:150: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = torch.cuda.amp.GradScaler(enabled=False)
+ep 001 loss 0.0769 val 0.07873 gn 1.731 lr 2.00e-04 151s
+ep 002 loss 0.0368 val 0.06201 gn 1.116 lr 1.99e-04 151s
+ep 003 loss 0.0311 val 0.05886 gn 1.686 lr 1.98e-04 151s
+ep 004 loss 0.0283 val 0.06469 gn 0.738 lr 1.96e-04 151s
+ep 005 loss 0.0265 val 0.05841 gn 2.145 lr 1.93e-04 151s
+ep 006 loss 0.0250 val 0.05990 gn 1.412 lr 1.90e-04 151s
+ep 007 loss 0.0242 val 0.05974 gn 0.929 lr 1.86e-04 151s
+ep 008 loss 0.0231 val 0.06211 gn 0.618 lr 1.82e-04 151s
+ep 009 loss 0.0223 val 0.06455 gn 0.991 lr 1.77e-04 153s
+ep 010 loss 0.0220 val 0.06044 gn 0.383 lr 1.72e-04 154s
+ep 011 loss 0.0215 val 0.06034 gn 0.689 lr 1.66e-04 211s
+ep 012 loss 0.0208 val 0.06720 gn 0.874 lr 1.60e-04 216s
+ep 013 loss 0.0204 val 0.05942 gn 0.705 lr 1.54e-04 169s
+ep 014 loss 0.0200 val 0.06075 gn 0.739 lr 1.47e-04 153s
+ep 015 loss 0.0196 val 0.05591 gn 0.646 lr 1.40e-04 157s
+ep 016 loss 0.0193 val 0.05862 gn 0.340 lr 1.32e-04 152s
+ep 017 loss 0.0191 val 0.05525 gn 0.820 lr 1.25e-04 151s
+ep 018 loss 0.0187 val 0.05297 gn 0.519 lr 1.17e-04 151s
+ep 019 loss 0.0184 val 0.05643 gn 0.661 lr 1.09e-04 152s
+ep 020 loss 0.0179 val 0.05423 gn 0.365 lr 1.01e-04 151s
+ep 021 loss 0.0178 val 0.05396 gn 1.037 lr 9.34e-05 151s
+ep 022 loss 0.0174 val 0.05271 gn 0.531 lr 8.55e-05 151s
+ep 023 loss 0.0174 val 0.05435 gn 0.808 lr 7.77e-05 151s
+ep 024 loss 0.0171 val 0.05384 gn 0.861 lr 7.01e-05 150s
+ep 025 loss 0.0168 val 0.05377 gn 0.687 lr 6.26e-05 150s
+ep 026 loss 0.0165 val 0.05483 gn 0.803 lr 5.54e-05 150s
+ep 027 loss 0.0164 val 0.05221 gn 0.226 lr 4.85e-05 151s
+ep 028 loss 0.0162 val 0.05627 gn 1.056 lr 4.19e-05 150s
+ep 029 loss 0.0159 val 0.05371 gn 0.248 lr 3.56e-05 150s
+ep 030 loss 0.0158 val 0.05609 gn 0.433 lr 2.98e-05 151s
+ep 031 loss 0.0157 val 0.05565 gn 0.328 lr 2.43e-05 150s
+ep 032 loss 0.0155 val 0.05565 gn 0.194 lr 1.94e-05 151s
+ep 033 loss 0.0154 val 0.05392 gn 0.700 lr 1.50e-05 151s
+ep 034 loss 0.0153 val 0.05298 gn 0.347 lr 1.11e-05 150s
+ep 035 loss 0.0152 val 0.05364 gn 0.223 lr 7.74e-06 150s
+ep 036 loss 0.0151 val 0.05403 gn 0.473 lr 4.98e-06 151s
+ep 037 loss 0.0150 val 0.05355 gn 0.112 lr 2.81e-06 152s
+ep 038 loss 0.0151 val 0.05366 gn 0.365 lr 1.25e-06 155s
+ep 039 loss 0.0151 val 0.05376 gn 0.408 lr 3.13e-07 155s
+ep 040 loss 0.0151 val 0.05373 gn 0.231 lr 0.00e+00 152s
+BEST 0.05220732670185858

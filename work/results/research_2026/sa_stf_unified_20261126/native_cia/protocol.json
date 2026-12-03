@@ -1,0 +1,41 @@
+{
+  "dataset": "CIA",
+  "target": "2002-04-17",
+  "folder_dates": [
+    "2002-04-11",
+    "2002-04-18",
+    "2002-04-27"
+  ],
+  "fine_dates": [
+    "2002-04-10",
+    "2002-04-17",
+    "2002-04-26"
+  ],
+  "source_url": "https://drive.google.com/file/d/1lE4z7dQbo-U2G063MNiM0rTdtVgC9gv9/view",
+  "checkpoint_sha256": "46abd3388c6915fe68bbdc42a0c0a0831459c0648f5ac173e758a02c2bf13fc7",
+  "architecture_parameter_values": 83839558,
+  "manifest_sha256": "8af884576a57cc14fa56127156c27e1f7fd2b9a79dcafdc94c3458025cedca4d",
+  "repeats": [
+    0,
+    1,
+    2
+  ],
+  "seed_namespace": "common_flood_v1",
+  "steps": 50,
+  "eta": 0.0,
+  "device": "cuda",
+  "precision": "float32",
+  "torch": "2.5.1+cu121",
+  "author_protocol_sha256": "e1ef492198414f56a6d2d230c9d048aa0a372d34478a9b654fbedc98a1fee2dc",
+  "selection_protocol_sha256": "b4d17a2942f4aa5dbd486de33e232851e78dc2b60042df181952be309259a5fb",
+  "unchanged_sampling_methods": [
+    "get_x0_predict",
+    "DDIM",
+    "sample",
+    "q_sample",
+    "p_sample_loop",
+    "p_sample",
+    "p_mean_variance"
+  ],
+  "runner_sha256": "c50e148e5fe36a14cdd9c9be78684a78410b0466c69f2d59a8f8902a7e4bf5eb"
+}

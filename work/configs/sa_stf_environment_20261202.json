@@ -1,0 +1,36 @@
+{
+  "recorded_cst": "2026-12-02T14:25:01+08:00",
+  "python": "3.12.10",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "packages": {
+    "torch": "2.5.1+cu121",
+    "torchvision": "0.20.1",
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "einops": "0.8.2",
+    "tqdm": "4.70.1",
+    "Pillow": "13.0.0",
+    "matplotlib": "3.11.2",
+    "requests": "2.34.2"
+  },
+  "upstreams": {
+    "SA-STF": {
+      "commit": "34b139741009da2a407b7fc3f84b901fad29242d",
+      "tracked_changes": []
+    },
+    "STCAFormer": {
+      "commit": "d52b9ceba7de18f2c84a715d0a35ef4a2ef53843",
+      "tracked_changes": []
+    },
+    "STF": {
+      "commit": "22a1c99c0bbd06e4ef931733dbcea9780b0ffd5b",
+      "tracked_changes": []
+    },
+    "STFMamba": {
+      "commit": "780e3df35c87f377d7c359eb784aca8a8490123f",
+      "tracked_changes": []
+    }
+  },
+  "original_venv": "work/envs/research_v1",
+  "original_venv_inherits_system_site_packages": true
+}

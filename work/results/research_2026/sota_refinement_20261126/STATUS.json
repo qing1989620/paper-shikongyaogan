@@ -1,0 +1,14 @@
+{
+  "state": "initial_comparison_complete",
+  "verified_at_cst": "2026-11-26T22:36:54.5377002+08:00",
+  "active_experiment_workers": 0,
+  "paired_metric_rows": 6096,
+  "sa_stf_targets": [
+    "2004-12-12",
+    "2005-01-13",
+    "2005-01-29"
+  ],
+  "stcaformer_pilot_train_updates": 256,
+  "results_sha256": "c2922990d02cd8061388798de204850156f34644aa48f5ffa6b188926d1eb550",
+  "plan_sha256": "08726f4a7fb963d5f4fe0e0cb914229551f2a484c072ead6e310160cdf517bc6"
+}

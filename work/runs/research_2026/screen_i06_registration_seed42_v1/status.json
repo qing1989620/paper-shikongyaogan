@@ -1,0 +1,14 @@
+{
+  "state": "complete",
+  "method": "i06_registration",
+  "seed": 42,
+  "epochs": 6,
+  "pid": 27068,
+  "epoch": 6,
+  "batch": 1200,
+  "total_batches": 1200,
+  "updated_cst": "2026-11-19T04:58:54.083429+08:00",
+  "loss": 0.018143643168732525,
+  "val_rmse": 0.024045178405423133,
+  "best_rmse": 0.02365719301936527
+}

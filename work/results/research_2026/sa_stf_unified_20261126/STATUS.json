@@ -1,0 +1,16 @@
+{
+  "state": "unified_comparison_complete",
+  "verified_at_cst": "2026-11-26T23:14:43.9171221+08:00",
+  "targets": [
+    "2004-12-12",
+    "2005-01-13",
+    "2005-01-29",
+    "2002-04-17"
+  ],
+  "paired_metric_rows": 6030,
+  "native_draws": 1206,
+  "max_matched_mean_difference": 5.364418029785156E-07,
+  "active_study_workers": 0,
+  "frozen_protocol_sha256": "b4d17a2942f4aa5dbd486de33e232851e78dc2b60042df181952be309259a5fb",
+  "results_sha256": "0147809d0e0f2e1c229b61ad43a6777877df14137e7acf745e6520670ecbf308"
+}

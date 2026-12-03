@@ -1,0 +1,31 @@
+{
+  "archived_at": "2026-12-01T22:56:43+08:00",
+  "source": "work/results/research_2026/sa_stf_supported_boundary_20261201",
+  "protocol_id": "sa_stf_supported_boundary_v4_2",
+  "seed": 42,
+  "recorded_metric_counts": {
+    "improved": 8,
+    "declined": 10,
+    "equal": 0,
+    "undefined": 0
+  },
+  "prior_archive": "archive/snapshots/2026-12-01_sa_stf_v4_1",
+  "packages": {
+    "SA_STF_v4_2_experiment_records.zip": {
+      "count": 114,
+      "bytes": 2043742,
+      "sha256": "341d8d96e2b14a2e3f8c728d39eb1b9add36f1d4fd23aa0a184ca465d2a01cd7"
+    },
+    "SA_STF_v4_2_cross_cell_checkpoints.zip": {
+      "count": 2,
+      "bytes": 1343018375,
+      "sha256": "df3d435ef72d846a84a60505b8d23dce15023582a42390cfe7adf221f38b0670"
+    },
+    "SA_STF_v4_2_within_cell_checkpoints.zip": {
+      "count": 2,
+      "bytes": 1343018381,
+      "sha256": "516cd6f36c90c3f12b194731e585dc9af044d538452f8d4be9ba90d2e1303736"
+    }
+  },
+  "verified": true
+}

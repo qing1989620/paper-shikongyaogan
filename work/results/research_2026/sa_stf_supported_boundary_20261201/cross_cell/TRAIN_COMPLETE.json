@@ -1,0 +1,9 @@
+{
+  "checkpoint_sha256": "4866e52c8ff27244a27ed3b09328c2120692ee22f2f3fc65544fabd9cd1e8f99",
+  "protocol_sha256": "2baff03018a621fc07f01b5e74acdd59013b6d6aa34dcc55e98e664b26d38f28",
+  "history_sha256": "119e6afa85b6054e7efc867a33ff195a41f1edb2273b4a8e1995929f5d550670",
+  "epochs": 40,
+  "training_samples": 59760,
+  "optimizer_updates": 14960,
+  "completed_cst": "2026-12-01T06:31:59.737867+08:00"
+}

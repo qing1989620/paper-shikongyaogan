@@ -1,0 +1,8 @@
+{
+  "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "torch": "2.5.1+cu121",
+  "val": {
+    "LGC/val/val_r0000_c0000": "5e357b1c4b8d7a8c02be3b26006d1567e7f03810405177e52ac35566646d405d",
+    "CIA/val/val0_r0000_c0000": "fdffa3f26acaf02bc279b299cde3b72172f20d12d1b5637e84162e2d6f259416"
+  }
+}

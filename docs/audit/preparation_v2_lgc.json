@@ -1,0 +1,103 @@
+{
+  "dataset": "LGC",
+  "groups": [
+    {
+      "id": "train0",
+      "dates": [
+        "2004-04-16",
+        "2004-05-02",
+        "2004-07-05"
+      ]
+    },
+    {
+      "id": "train1",
+      "dates": [
+        "2004-05-02",
+        "2004-07-05",
+        "2004-08-22"
+      ]
+    },
+    {
+      "id": "train2",
+      "dates": [
+        "2004-07-05",
+        "2004-08-06",
+        "2004-08-22"
+      ]
+    },
+    {
+      "id": "train3",
+      "dates": [
+        "2004-08-22",
+        "2004-10-25",
+        "2004-11-26"
+      ]
+    },
+    {
+      "id": "train4",
+      "dates": [
+        "2004-10-25",
+        "2004-11-26",
+        "2004-12-12"
+      ]
+    },
+    {
+      "id": "train5",
+      "dates": [
+        "2004-05-02",
+        "2004-07-05",
+        "2004-08-06"
+      ]
+    },
+    {
+      "id": "train6",
+      "dates": [
+        "2004-07-05",
+        "2004-08-22",
+        "2004-10-25"
+      ]
+    },
+    {
+      "id": "train7",
+      "dates": [
+        "2004-08-06",
+        "2004-08-22",
+        "2004-10-25"
+      ]
+    },
+    {
+      "id": "train8",
+      "dates": [
+        "2004-08-06",
+        "2004-10-25",
+        "2004-11-26"
+      ]
+    },
+    {
+      "id": "train9",
+      "dates": [
+        "2004-08-22",
+        "2004-11-26",
+        "2004-12-12"
+      ]
+    }
+  ],
+  "patches": 1200,
+  "withheld_target_dates": [
+    "2005-01-13",
+    "2005-03-02"
+  ],
+  "train_fine_overlap": [],
+  "status": "representative_verification_passed",
+  "raw_offset": [
+    0,
+    0
+  ],
+  "crop": [
+    2560,
+    3072
+  ],
+  "note": "CIA filters out calib triples containing any heldout target fine date; not the author training split",
+  "checked_patches": 30,
+  "output": "work/data/patches_lgc/train"
+}

@@ -1,0 +1,11 @@
+{
+  "state": "complete",
+  "method": "i14_masked_ema",
+  "seed": 42,
+  "epochs": 1,
+  "pid": 13064,
+  "epoch": 1,
+  "updated_cst": "2026-11-19T00:41:35.252089+08:00",
+  "val_rmse": 0.0199814410880208,
+  "best_rmse": 0.0199814410880208
+}

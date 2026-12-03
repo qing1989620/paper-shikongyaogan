@@ -1,0 +1,32 @@
+{
+  "strict_checkpoint_load": true,
+  "sampling_method_AST_unchanged": [
+    "get_x0_predict",
+    "DDIM",
+    "sample",
+    "q_sample",
+    "p_sample_loop",
+    "p_sample",
+    "p_mean_variance"
+  ],
+  "training_only_VGG_removed": true,
+  "original_sampler_sha256": "1e959b3e3548f59c2d64ab9dd211e23e6b85eefb889c248fba38a2292ae508be",
+  "author_weight_training_date_overlap": "unknown",
+  "main_table_eligible": false,
+  "functional_smoke_passed": true,
+  "device": "cpu",
+  "spatial_size": 32,
+  "sampling_steps": 50,
+  "seconds": 6.437000000034459,
+  "output_shape": [
+    1,
+    6,
+    32,
+    32
+  ],
+  "output_range": [
+    -0.901020884513855,
+    -0.19738994538784027
+  ],
+  "scope": "small functional test, no accuracy or speed comparison claim"
+}

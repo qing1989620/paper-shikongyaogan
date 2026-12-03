@@ -1,0 +1,11 @@
+{
+  "source": "https://github.com/ZZZhangjinsong/SA-STF",
+  "dataset_label": "LGC",
+  "bytes": 335480078,
+  "sha256": "19b45ad52c471931d2519daaa47a0ea8e2831754b159dbe0e61c9ce0b49ac3c8",
+  "tensor_keys": 297,
+  "parameter_values": 83839558,
+  "training_date_overlap": "unknown",
+  "status": "downloaded_safe_tensor_load_passed_not_evaluated",
+  "metadata": {}
+}

@@ -1,0 +1,37 @@
+{
+  "mean_patch_rmse": 0.025093827194844685,
+  "n_predictions": 360,
+  "n_patches": 120,
+  "noise_repeat_rmse": [
+    0.02509315065749816,
+    0.025087209658684093,
+    0.02510112016393015
+  ],
+  "metric_version": "reflectance_v1",
+  "exposure": "legacy_exposed_development_only",
+  "sampler": {
+    "steps": 1,
+    "eta": 0.0
+  },
+  "time_cst": "2026-11-24T14:37:45.758603+08:00",
+  "mae": 0.016946850444591377,
+  "mae_undefined": 0,
+  "psnr_db": 32.227699608180146,
+  "psnr_db_undefined": 0,
+  "ssim": 0.9267802462724931,
+  "ssim_undefined": 0,
+  "sam_rad": 0.08849651709303842,
+  "sam_rad_undefined": 0,
+  "sam_deg": 5.070476931038451,
+  "sam_deg_undefined": 0,
+  "ergas": 0.9999352200800391,
+  "ergas_undefined": 0,
+  "cc": 0.8237470935905007,
+  "cc_undefined": 0,
+  "mechanism_diagnostics": {},
+  "method": "i02_bridge",
+  "seed": 123,
+  "best_epoch": 4,
+  "checkpoint_sha256": "1b961b9f5574485a574c7b5d6e37ac6de035cc8261374ffde45d6498af4cb811",
+  "peak_cuda_MiB": 1200.66845703125
+}

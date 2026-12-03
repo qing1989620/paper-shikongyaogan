@@ -1,0 +1,14 @@
+{
+  "state": "complete",
+  "method": "i12_recurrent",
+  "seed": 42,
+  "epochs": 40,
+  "pid": 23988,
+  "epoch": 40,
+  "batch": 1200,
+  "total_batches": 1200,
+  "updated_cst": "2026-11-23T19:29:12.553979+08:00",
+  "loss": 0.014935987138111765,
+  "val_rmse": 0.025422997953784134,
+  "best_rmse": 0.024342973509596452
+}

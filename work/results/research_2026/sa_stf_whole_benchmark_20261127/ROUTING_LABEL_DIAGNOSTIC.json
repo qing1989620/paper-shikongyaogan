@@ -1,0 +1,49 @@
+{
+  "scope": "all frozen tiles of each split; positivity from route_loss, event mask from make_masks, no predictions used",
+  "counts": {
+    "train": {
+      "LGC": {
+        "tiles": 1200,
+        "pixels": 78643200,
+        "event_pixels": 61237,
+        "cells": 307200,
+        "routing_positive_cells": 67232,
+        "event_cells": 7024,
+        "routing_positive_event_cells": 5388,
+        "event_pixels_in_positive_cells": 55494
+      },
+      "CIA": {
+        "tiles": 294,
+        "pixels": 19267584,
+        "event_pixels": 9901,
+        "cells": 75264,
+        "routing_positive_cells": 3877,
+        "event_cells": 1382,
+        "routing_positive_event_cells": 650,
+        "event_pixels_in_positive_cells": 6870
+      }
+    },
+    "test": {
+      "LGC": {
+        "tiles": 120,
+        "pixels": 7864320,
+        "event_pixels": 27094,
+        "cells": 30720,
+        "routing_positive_cells": 1624,
+        "event_cells": 1224,
+        "routing_positive_event_cells": 638,
+        "event_pixels_in_positive_cells": 22962
+      },
+      "CIA": {
+        "tiles": 168,
+        "pixels": 11010048,
+        "event_pixels": 6905,
+        "cells": 43008,
+        "routing_positive_cells": 613,
+        "event_cells": 617,
+        "routing_positive_event_cells": 209,
+        "event_pixels_in_positive_cells": 4822
+      }
+    }
+  }
+}

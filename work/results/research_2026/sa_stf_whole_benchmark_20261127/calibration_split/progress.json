@@ -1,0 +1,12 @@
+{
+  "arm": "calibration_split",
+  "epoch": 12,
+  "epochs": 12,
+  "tiles_seen_this_epoch": 1494,
+  "tiles_per_epoch": 1494,
+  "optimizer_updates": 4488,
+  "mean_loss": 0.04010875969302343,
+  "peak_allocated_mib": 2043.29052734375,
+  "elapsed_s_this_process": 6192.1570000000065,
+  "updated_cst": "2026-11-27T14:37:57.718441+08:00"
+}

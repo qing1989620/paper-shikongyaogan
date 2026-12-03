@@ -1,0 +1,17 @@
+{
+  "mean_patch_rmse": 0.39958609797888334,
+  "n_predictions": 360,
+  "n_patches": 120,
+  "noise_repeat_rmse": [
+    0.39959967335065205,
+    0.39957334970434505,
+    0.39958527088165285
+  ],
+  "metric_version": "reflectance_v1",
+  "exposure": "legacy_exposed_development_only",
+  "sampler": {
+    "steps": 1,
+    "eta": 0.0
+  },
+  "time_cst": "2026-11-24T14:38:11.106327+08:00"
+}

@@ -1,0 +1,62 @@
+{
+  "protocol_id": "sa_stf_observed_change_v4_1",
+  "plan_version": "v4.1",
+  "author_commit": "34b139741009da2a407b7fc3f84b901fad29242d",
+  "data_manifest": "docs/audit/dataset_manifest.csv",
+  "expected_counts": {
+    "LGC": {
+      "train": 1200,
+      "val": 120,
+      "test": 120
+    },
+    "CIA": {
+      "train": 294,
+      "val": 126,
+      "test": 168
+    }
+  },
+  "arms": [
+    "native",
+    "observed_change",
+    "native_event"
+  ],
+  "seed": 42,
+  "epochs": 40,
+  "patch_size": 256,
+  "effective_batch": 4,
+  "adam_lr": 0.0001,
+  "gradient_clip": 1,
+  "author_schedule_epochs": 200,
+  "checkpoint_every_updates": 128,
+  "training_precision": "BF16 autocast with FP32 parameters and Adam",
+  "evaluation_precision": "FP32",
+  "metric_version": "reflectance_v1",
+  "validation_draws": [
+    0,
+    1,
+    2
+  ],
+  "test_draws": [
+    0,
+    1,
+    2
+  ],
+  "sampling_steps": 50,
+  "stable_false_alarm_limit": 0.001,
+  "comparison_directions": {
+    "rmse": "lower",
+    "ssim": "higher",
+    "cc": "higher",
+    "sam_rad": "lower",
+    "ergas": "lower",
+    "event_rmse": "lower",
+    "boundary_f1": "higher",
+    "event_recall_at_fpr": "higher",
+    "stable_rmse": "lower"
+  },
+  "bootstrap": {
+    "spatial_block_size": 512,
+    "replicates": 1000,
+    "seed": 42
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "protocol_id": "sa_stf_supported_boundary_v4_2",
+  "study": "development_retest_on_previously_viewed_dates",
+  "seed": 42,
+  "primary_comparison": [
+    "native",
+    "cross_cell"
+  ],
+  "acceptance": "not_passed",
+  "metric_counts": {
+    "improved": 8,
+    "declined": 10,
+    "equal": 0,
+    "undefined": 0
+  },
+  "completed_cst": "2026-12-01T15:48:35.375139+08:00",
+  "reports_sha256": {
+    "summary.csv": "a6adcde9d3ac908d6936ce4f4dcee668dc677504b5b1fddd3487e906d8e7c56f",
+    "comparisons.csv": "8118118fa6693c04c6e6ea687367585c2f3da960fd35a68e9fdde6efb736cf2e",
+    "resources.csv": "d8a06df933009461f6b27644f8e74093b65c114cf9f831efc8118fdcda274433",
+    "failure_cases.csv": "e595374743dd0af5edbeaa6ff40a3b06c472b698af0ebdafe2ef1dac9e53f35f"
+  }
+}

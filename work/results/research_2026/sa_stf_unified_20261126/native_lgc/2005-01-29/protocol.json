@@ -1,0 +1,33 @@
+{
+  "dates": [
+    "2005-01-13",
+    "2005-01-29",
+    "2005-02-14"
+  ],
+  "roi": "120 non-overlapping 256 px tiles, top-left 2560x3072",
+  "checkpoint_sha256": "19b45ad52c471931d2519daaa47a0ea8e2831754b159dbe0e61c9ce0b49ac3c8",
+  "official_training_target_overlap": false,
+  "sources": {
+    "work/data/raw/LGC/Landsat/2005_013_Jan13/20050113_TM.int": "30ccb912d5e2c81b270b53be074acc310a9d37ef3bdf4a10ed1f95d9650dc08d",
+    "work/data/raw/LGC/Landsat/2005_029_Jan29/20050129_TM.int": "924b5a698d3041d4d43c7b01a6f3d5d93276ccd3da26b11069224631c7c31c3d",
+    "work/data/raw/LGC/Landsat/2005_045_Feb14/20050214_TM.int": "c6d9cff049399e68754b3346b7bfbb492061539f3ca1b5aa5d83d8008c5cb1a7",
+    "work/data/raw/LGC/MODIS/2005_013_Jan13/MOD09GA_A2005013.sur_refl.int": "ebcbc7d13d2585eb8e65b8e739435c27377f710ab57e6deab84d6955f2a3f360",
+    "work/data/raw/LGC/MODIS/2005_029_Jan29/MOD09GA_A2005029.sur_refl.int": "6d10abb03cbc59cb05ef916491608f448bd4127741b2d6a68e0032fc3065a976",
+    "work/data/raw/LGC/MODIS/2005_045_Feb14/MOD09GA_A2005045.sur_refl.int": "6a3309db91cd88a382b5b25f8db92363f506f6343ed9cd7e9bdb7c4bcd4ba212"
+  },
+  "native_steps": 50,
+  "eta": 0.0,
+  "torch": "2.5.1+cu121",
+  "device": "cuda",
+  "float": "fp32",
+  "seed_namespace": "common_flood_v1",
+  "repeats": [
+    1,
+    2
+  ],
+  "code_sha256": {
+    "cache_sa_stf_lgc.py": "d3e6dc7a9e0cd6e7489a91861a9f61dbc5f286bc669509a04297b23e175fc0a0",
+    "run_flood_diagnostics.py": "a50c93142edf320c8f94e7ffd5208f1bedbebcbb10396e1d2edac344644307c0",
+    "sa_stf_adapter.py": "26b0fa0dd51a2054316dccbfc05952b64eb4a2cfe18dfe1502e15d43762f8bf8"
+  }
+}

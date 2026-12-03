@@ -1,0 +1,24 @@
+{
+  "protocol_id": "sa_stf_full_training_v1",
+  "data_manifest": "docs/audit/dataset_manifest.csv",
+  "expected_counts": {
+    "LGC": {"train": 1200, "val": 120, "test": 120},
+    "CIA": {"train": 294, "val": 126, "test": 168}
+  },
+  "arms": ["native", "calibration", "split_diffusion", "innovation_route", "calibration_split", "full", "full_no_aux"],
+  "seed": 42,
+  "epochs": 12,
+  "patch_size": 256,
+  "effective_batch": 4,
+  "adam_lr": 0.0001,
+  "gradient_clip": 1.0,
+  "author_schedule_epochs": 200,
+  "checkpoint_every_updates": 128,
+  "metric_version": "reflectance_v1",
+  "validation_draws": [0, 1, 2],
+  "test_draws": [0, 1, 2],
+  "published_reference_groups": {"LGC": ["test"], "CIA": ["test2"]},
+  "training_precision": "BF16 autocast; FP32 parameters and optimizer",
+  "evaluation_precision": "FP32",
+  "sampling_steps": 50
+}

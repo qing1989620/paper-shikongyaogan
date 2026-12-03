@@ -1,0 +1,12 @@
+{
+  "arm": "native_event",
+  "epoch": 40,
+  "epochs": 40,
+  "tiles_seen_this_epoch": 1494,
+  "tiles_per_epoch": 1494,
+  "optimizer_updates": 14960,
+  "mean_loss": 0.025223410902158364,
+  "peak_allocated_mib": 2042.74267578125,
+  "elapsed_s_this_process": 23713.25,
+  "updated_cst": "2026-11-29T13:06:26.728196+08:00"
+}

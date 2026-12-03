@@ -1,0 +1,24 @@
+{
+  "predictions": 600,
+  "native_checkpoints_equal": true,
+  "native_protocol_sha256": "57df55ceab00b29444eca195c82d4d27195737e6d3a5533328c15e8865f82302",
+  "input_source_sha256": {
+    "work/data/raw/LGC/Landsat/2005_013_Jan13/20050113_TM.int": "30ccb912d5e2c81b270b53be074acc310a9d37ef3bdf4a10ed1f95d9650dc08d",
+    "work/data/raw/LGC/Landsat/2005_029_Jan29/20050129_TM.int": "924b5a698d3041d4d43c7b01a6f3d5d93276ccd3da26b11069224631c7c31c3d",
+    "work/data/raw/LGC/Landsat/2005_045_Feb14/20050214_TM.int": "c6d9cff049399e68754b3346b7bfbb492061539f3ca1b5aa5d83d8008c5cb1a7",
+    "work/data/raw/LGC/MODIS/2005_013_Jan13/MOD09GA_A2005013.sur_refl.int": "ebcbc7d13d2585eb8e65b8e739435c27377f710ab57e6deab84d6955f2a3f360",
+    "work/data/raw/LGC/MODIS/2005_029_Jan29/MOD09GA_A2005029.sur_refl.int": "6d10abb03cbc59cb05ef916491608f448bd4127741b2d6a68e0032fc3065a976",
+    "work/data/raw/LGC/MODIS/2005_045_Feb14/MOD09GA_A2005045.sur_refl.int": "6a3309db91cd88a382b5b25f8db92363f506f6343ed9cd7e9bdb7c4bcd4ba212"
+  },
+  "ledger_sha256": "c8b157c252bddfbd7cfc08990fc87532ee05a1048a70eddaa1b9f6f52d02a4bc",
+  "script_sha256": "f2c490df6e8412a650bfa4753a5f55d897dea3152d581779d467e24c4e63235e",
+  "algorithm_sha256": "fc21a999bee04b298e9688683d1c542dfe74b069c5fab3b53f01c7082ca6165a",
+  "modes": [
+    "original",
+    "uncalibrated_mean",
+    "calibrated_mean",
+    "dual_anchor_detail",
+    "displaced_detail"
+  ],
+  "max_detail_vs_calibrated_coarse_mean_diff": 5.364418029785156e-07
+}

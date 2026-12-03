@@ -1,0 +1,50 @@
+{
+  "stable_fpr_limit": 0.001,
+  "arms": {
+    "native": {
+      "by_dataset": {
+        "LGC": {
+          "threshold_milli": 44,
+          "event_recall": 0.018972614999105065,
+          "stable_fpr": 0.0007931177017670766
+        },
+        "CIA": {
+          "threshold_milli": 42,
+          "event_recall": 0.0028561476837338905,
+          "stable_fpr": 0.0007535171552939147
+        }
+      },
+      "val_ledger_sha256": "b57f1c940ee87a365730538308d396af146aa04d321049d869650dd2198b4bee"
+    },
+    "observed_change": {
+      "by_dataset": {
+        "LGC": {
+          "threshold_milli": 84,
+          "event_recall": 0.012469423065449556,
+          "stable_fpr": 0.0009580276256415556
+        },
+        "CIA": {
+          "threshold_milli": 58,
+          "event_recall": 0.20195053988157435,
+          "stable_fpr": 0.000964268643217839
+        }
+      },
+      "val_ledger_sha256": "ed9d3a9d5a592971803c74e7d849e65e24b50a03e99f44645a27887f84ddee64"
+    },
+    "native_event": {
+      "by_dataset": {
+        "LGC": {
+          "threshold_milli": 64,
+          "event_recall": 0.08197601575085019,
+          "stable_fpr": 0.000929179153318866
+        },
+        "CIA": {
+          "threshold_milli": 102,
+          "event_recall": 0.16551724137931034,
+          "stable_fpr": 0.0009604312162709358
+        }
+      },
+      "val_ledger_sha256": "70cfaabcc7ab86ff432ff46177bfe405e8a3a149193dfe7f2b189bcd97587dd7"
+    }
+  }
+}

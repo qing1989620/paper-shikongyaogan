@@ -1,0 +1,35 @@
+{
+  "archived_at": "2026-12-01T00:22:37+08:00",
+  "source": "work/results/research_2026/sa_stf_observed_change_20261128",
+  "protocol_id": "sa_stf_observed_change_v4_1",
+  "seed": 42,
+  "metric_counts": {
+    "improved": 8,
+    "declined": 10,
+    "equal": 0,
+    "undefined": 0
+  },
+  "packages": {
+    "SA_STF_v4_1_experiment_records.zip": {
+      "count": 103,
+      "bytes": 1470820,
+      "sha256": "47e1c2827b558c86dda9c1fb816bcc4f65c27caf076bc0c742a0bbe81877be4e"
+    },
+    "SA_STF_v4_1_native_checkpoints.zip": {
+      "count": 2,
+      "bytes": 1337712191,
+      "sha256": "39e141238f4ceaa920b02f79a262570abc7457716dfc324f70296eb1fce6ae72"
+    },
+    "SA_STF_v4_1_observed_change_checkpoints.zip": {
+      "count": 2,
+      "bytes": 1343017363,
+      "sha256": "dd66aa8497b08fb0e24873f39027a6fa928e17c4e6b5c224b22f1cbc69c1b4a8"
+    },
+    "SA_STF_v4_1_native_event_checkpoints.zip": {
+      "count": 2,
+      "bytes": 1337712227,
+      "sha256": "fe3e4cbc55384e218eb986b9796dff7a4b8b1f6434c33fb775cd31a97915e578"
+    }
+  },
+  "verified": true
+}

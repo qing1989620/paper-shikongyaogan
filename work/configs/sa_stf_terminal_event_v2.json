@@ -1,0 +1,7 @@
+{
+  "protocol_id": "sa_stf_terminal_event_v2",
+  "base_config": "work/configs/sa_stf_full_training_v1.json",
+  "archived_run": "work/results/research_2026/sa_stf_whole_benchmark_20261127",
+  "arms": ["endpoint_only", "single_clock", "split_event_signed", "split_event_l1"],
+  "stable_false_alarm_limits": [0.001, 0.01]
+}

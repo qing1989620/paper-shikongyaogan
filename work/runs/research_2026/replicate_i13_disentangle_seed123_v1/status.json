@@ -1,0 +1,14 @@
+{
+  "state": "complete",
+  "method": "i13_disentangle",
+  "seed": 123,
+  "epochs": 40,
+  "pid": 6288,
+  "epoch": 40,
+  "batch": 1200,
+  "total_batches": 1200,
+  "updated_cst": "2026-11-24T06:30:53.618509+08:00",
+  "loss": 0.015349601207611462,
+  "val_rmse": 0.026160502653672462,
+  "best_rmse": 0.024257514007493024
+}

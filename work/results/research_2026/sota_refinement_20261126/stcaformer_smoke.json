@@ -1,0 +1,35 @@
+{
+  "scope": "one random-initialized train step; runtime and shape only",
+  "upstream_commit": "d52b9ceba7de18f2c84a715d0a35ef4a2ef53843",
+  "source_sha256": {
+    "model.py": "efae54805998fdbe8e2514e572fb2b9321e7325fbf1637bcf0b63e715939c8fd",
+    "STF.py": "33392f8529f13acba6d66124e53908a66c337ff3036db04abfbf0a1093f40af1",
+    "DPU.py": "53fc023743df5afaf17af7b5d4fdd1ec31bcc574235342a6282fc9736d301482",
+    "MSSF.py": "62ec5a678bc756a4fa4460563f78b73d9020fd42bd9cfcfe13b46c4644da1da1"
+  },
+  "test_patch": "LGC/train/train0_r0000_c0000",
+  "input": [
+    "f0",
+    "c1"
+  ],
+  "output_shape": [
+    1,
+    6,
+    256,
+    256
+  ],
+  "padded_shape": [
+    1,
+    6,
+    288,
+    288
+  ],
+  "parameter_count": 20883230,
+  "forward_seconds": 0.9220000000004802,
+  "step_seconds": 1.6720000000004802,
+  "max_allocated_mib": 3023.54052734375,
+  "max_reserved_mib": 3414.0,
+  "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "checkpoint_available": false,
+  "finite_forward_and_backward": true
+}

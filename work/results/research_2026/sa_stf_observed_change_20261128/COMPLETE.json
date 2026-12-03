@@ -1,0 +1,23 @@
+{
+  "protocol_id": "sa_stf_observed_change_v4_1",
+  "seed": 42,
+  "completed_cst": "2026-11-29T15:09:37.548568+08:00",
+  "primary_comparison": [
+    "native",
+    "observed_change"
+  ],
+  "acceptance": "not_passed",
+  "metric_counts": {
+    "improved": 8,
+    "declined": 10,
+    "equal": 0,
+    "undefined": 0
+  },
+  "validation_thresholds_sha256": "7a24f0256aa02c1583481f84e32c33f7816ee45e6a7ab069377528bb1e786879",
+  "reports_sha256": {
+    "summary.csv": "e562a28f1532ac95f199db642d23d8eb046c180794168f3fef8894faf2e06334",
+    "comparisons.csv": "eedfacc532d12d1625a76992a534e4c536e813528d245991d8789dfb8dc9694c",
+    "resources.csv": "b8df2bc711258e94e0400aa64851f9124dd077881424c611801671d2ab7cf125",
+    "failure_cases.csv": "e51413c300f31f0d762a80e5f075c60750ec24a93d979b701117b383eb5d19e6"
+  }
+}

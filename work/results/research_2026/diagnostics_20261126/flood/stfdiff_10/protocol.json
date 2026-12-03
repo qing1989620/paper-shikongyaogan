@@ -1,0 +1,38 @@
+{
+  "model": "stfdiff_10",
+  "steps": 10,
+  "eta": 0.0,
+  "precision": "float32",
+  "tf32": false,
+  "device": "cuda",
+  "torch": "2.5.1+cu121",
+  "repeats": 3,
+  "checkpoint": "work/runs/base/best.pth",
+  "checkpoint_sha256": "cde34c70a45e8252a695c65de09ed38c41bcaa3c53ab69de4f2546ac87f7a1b3",
+  "manifest_sha256": "2738a2a3ec26388d1bb2887db86d41e3b24ce7b3fecb89578938428a79a60e49",
+  "patches": 120,
+  "dates": [
+    "2004-12-28",
+    "2005-01-13",
+    "2005-01-29"
+  ],
+  "roi": "top-left 2560x3072, 120 non-overlapping 256 x 256 tiles",
+  "scene": "previously exposed LGC flood development scene",
+  "seed_namespace": "common_flood_v1",
+  "author_protocol_sha256": "e1ef492198414f56a6d2d230c9d048aa0a372d34478a9b654fbedc98a1fee2dc",
+  "author_adapter_audit": null,
+  "author_condition_cache_audit": null,
+  "prediction_archive": "repeat 0, exact float32 reflectance; SAF per-cell stable channel fraction for SA-STF",
+  "spatial_scale": "aligned 16x16 box averages on resampled grid",
+  "thresholds": {
+    "coarse_change_rms": 0.03,
+    "fine_change_rms": 0.06,
+    "stable_anchor_rms": 0.02,
+    "stable_target_rms": 0.02,
+    "coarse_error_rms_fit": 0.02,
+    "detail_error_rms": 0.03,
+    "min_mixed_cell_pixels_per_class": 16,
+    "boundary_tolerance_px": 2
+  },
+  "script_sha256": "a50c93142edf320c8f94e7ffd5208f1bedbebcbb10396e1d2edac344644307c0"
+}

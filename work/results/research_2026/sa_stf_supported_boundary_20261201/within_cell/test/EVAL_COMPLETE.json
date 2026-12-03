@@ -1,0 +1,7 @@
+{
+  "rows": 864,
+  "ledger_sha256": "576eff8a5c6f752e194ed6decf55a9c377c30e8c9abd96e8f0ccb55d7cc8dea8",
+  "per_date_sha256": "2b21ad7bafac34ed68267a881c076b349bb6a367bec6714bec5ad7b3aae79c74",
+  "protocol_sha256": "fdbce7ef539a93d73d55a7d9a5fe88253bc18829566f24fbb2fb33ff5ff36eb2",
+  "completed_cst": "2026-12-01T15:48:03.993755+08:00"
+}

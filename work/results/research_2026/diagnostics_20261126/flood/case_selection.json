@@ -1,0 +1,14 @@
+[
+  {
+    "type": "Boundary localization",
+    "patch": "LGC/test/test_r1536_c1024",
+    "shown_noise_repeat": 0,
+    "selection": "largest recurring misplaced cell count"
+  },
+  {
+    "type": "Transient change",
+    "patch": "LGC/test/test_r2048_c2816",
+    "shown_noise_repeat": 0,
+    "selection": "largest mean missed transient area at the fine-change threshold"
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "native": {
+    "dataset": "LGC",
+    "loss": 0.2116968035697937,
+    "base": 0.2116968035697937,
+    "cross": 0.0,
+    "updates": 5,
+    "seconds_per_step": 0.3458386749998681,
+    "peak_allocated_mib": 1982.92578125
+  },
+  "full": {
+    "dataset": "CIA",
+    "loss": 0.32290664315223694,
+    "base": 0.23509415984153748,
+    "cross": 0.018082257360219955,
+    "updates": 5,
+    "seconds_per_step": 0.3500127750012325,
+    "peak_allocated_mib": 2042.58447265625
+  }
+}

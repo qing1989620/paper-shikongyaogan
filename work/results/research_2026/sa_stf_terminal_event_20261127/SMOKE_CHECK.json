@@ -1,0 +1,47 @@
+{
+  "training_tile": "LGC/train/train0_r0512_c2560",
+  "event_pixels": 140,
+  "arms": {
+    "endpoint_only": {
+      "trajectory_error": 3.5762786865234375e-07,
+      "truth_effect_at_terminal": 0.0,
+      "initial_state_error": 0.0,
+      "params": 83839558,
+      "peak_mib": 1996.4443359375,
+      "last_loss": 0.49122926592826843,
+      "gradient_norm": 5.508147239685059,
+      "last_update_seconds": 0.35242169999401085,
+      "eval_steps": 50
+    },
+    "single_clock": {
+      "trajectory_error": 4.76837158203125e-07,
+      "truth_effect_at_terminal": 0.0,
+      "initial_state_error": 0.0,
+      "params": 83839558,
+      "peak_mib": 1994.51220703125,
+      "last_loss": 0.6351020336151123,
+      "gradient_norm": 7.097437858581543,
+      "last_update_seconds": 0.3472535000037169
+    },
+    "split_event_signed": {
+      "trajectory_error": 4.76837158203125e-07,
+      "truth_effect_at_terminal": 0.0,
+      "initial_state_error": 0.0,
+      "params": 83839558,
+      "peak_mib": 1994.76220703125,
+      "last_loss": 0.9119627475738525,
+      "gradient_norm": 10.848271369934082,
+      "last_update_seconds": 0.3394496999972034
+    },
+    "split_event_l1": {
+      "trajectory_error": 4.76837158203125e-07,
+      "truth_effect_at_terminal": 0.0,
+      "initial_state_error": 0.0,
+      "params": 83839558,
+      "peak_mib": 2002.69970703125,
+      "last_loss": 0.9617981910705566,
+      "gradient_norm": 11.29334545135498,
+      "last_update_seconds": 0.3434609000105411
+    }
+  }
+}

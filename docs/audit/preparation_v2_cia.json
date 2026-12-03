@@ -1,0 +1,91 @@
+{
+  "dataset": "CIA",
+  "groups": [
+    {
+      "id": "train0",
+      "dates": [
+        "2001-10-08",
+        "2001-10-17",
+        "2001-11-02"
+      ]
+    },
+    {
+      "id": "train1",
+      "dates": [
+        "2001-10-17",
+        "2001-11-02",
+        "2001-11-09"
+      ]
+    },
+    {
+      "id": "train2",
+      "dates": [
+        "2001-11-02",
+        "2001-11-09",
+        "2001-11-25"
+      ]
+    },
+    {
+      "id": "train3",
+      "dates": [
+        "2001-11-09",
+        "2001-11-25",
+        "2001-12-04"
+      ]
+    },
+    {
+      "id": "train4",
+      "dates": [
+        "2001-11-25",
+        "2001-12-04",
+        "2002-01-05"
+      ]
+    },
+    {
+      "id": "train5",
+      "dates": [
+        "2001-12-04",
+        "2002-01-05",
+        "2002-01-12"
+      ]
+    },
+    {
+      "id": "train6",
+      "dates": [
+        "2002-01-05",
+        "2002-01-12",
+        "2002-02-13"
+      ]
+    }
+  ],
+  "patches": 294,
+  "withheld_target_dates": [
+    "2002-02-22",
+    "2002-03-10",
+    "2002-03-17",
+    "2002-04-02",
+    "2002-04-11",
+    "2002-04-18",
+    "2002-04-27"
+  ],
+  "train_fine_overlap": [],
+  "status": "generated",
+  "raw_offset": [
+    124,
+    92
+  ],
+  "crop": [
+    1792,
+    1536
+  ],
+  "note": "CIA filters out calib triples containing any heldout target fine date; not the author training split",
+  "excluded_calib_triples": [
+    [
+      "2002-01-12",
+      "2002-02-13",
+      "2002-02-22"
+    ]
+  ],
+  "checked_patches": 294,
+  "output": "work/data/patches_cia/train"
+}

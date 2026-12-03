@@ -1,0 +1,59 @@
+{
+  "scope": "all frozen test tiles, deterministic, no model fitting or target inputs",
+  "results": {
+    "LGC": {
+      "anchor_interpolation": {
+        "tiles": 120,
+        "mean_scene_rmse": 0.028305691140358614,
+        "day_rmse": {
+          "2005-01-13": 0.028305691140358614
+        },
+        "event_recall_pct": 0.0,
+        "event_rmse": 0.08320376723775622,
+        "boundary_f1": 0,
+        "stable_rmse": 0.00949162290315313
+      },
+      "anchor_plus_direct_coarse": {
+        "tiles": 120,
+        "mean_scene_rmse": 0.02256794604165373,
+        "day_rmse": {
+          "2005-01-13": 0.02256794604165373
+        },
+        "event_recall_pct": 40.05683915257991,
+        "event_rmse": 0.032721535906768885,
+        "boundary_f1": 0.20918116991375776,
+        "stable_rmse": 0.012479309107390622
+      }
+    },
+    "CIA": {
+      "anchor_interpolation": {
+        "tiles": 168,
+        "mean_scene_rmse": 0.04310916287912184,
+        "day_rmse": {
+          "2002-04-02": 0.028662031307169843,
+          "2002-04-11": 0.028563951478492097,
+          "2002-04-18": 0.03917463668780302,
+          "2002-04-27": 0.0760360320430224
+        },
+        "event_recall_pct": 0.0,
+        "event_rmse": 0.08724932344925238,
+        "boundary_f1": 0,
+        "stable_rmse": 0.009813709974497584
+      },
+      "anchor_plus_direct_coarse": {
+        "tiles": 168,
+        "mean_scene_rmse": 0.04342504853869708,
+        "day_rmse": {
+          "2002-04-02": 0.029131824277198678,
+          "2002-04-11": 0.029658358210427893,
+          "2002-04-18": 0.038617038023279815,
+          "2002-04-27": 0.07629297364388195
+        },
+        "event_recall_pct": 3.8088341781317885,
+        "event_rmse": 0.06198958065446283,
+        "boundary_f1": 0.05739167105752085,
+        "stable_rmse": 0.012523864144802168
+      }
+    }
+  }
+}

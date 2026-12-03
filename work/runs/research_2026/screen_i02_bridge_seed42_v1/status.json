@@ -1,0 +1,14 @@
+{
+  "state": "complete",
+  "method": "i02_bridge",
+  "seed": 42,
+  "epochs": 6,
+  "pid": 2788,
+  "epoch": 6,
+  "batch": 1200,
+  "total_batches": 1200,
+  "updated_cst": "2026-11-19T01:59:47.577102+08:00",
+  "loss": -0.0010882032270698497,
+  "val_rmse": 0.024256397501772477,
+  "best_rmse": 0.023838492821798556
+}

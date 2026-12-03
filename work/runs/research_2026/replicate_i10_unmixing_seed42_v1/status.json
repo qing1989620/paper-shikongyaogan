@@ -1,0 +1,14 @@
+{
+  "state": "complete",
+  "method": "i10_unmixing",
+  "seed": 42,
+  "epochs": 40,
+  "pid": 22004,
+  "epoch": 40,
+  "batch": 1200,
+  "total_batches": 1200,
+  "updated_cst": "2026-11-23T11:20:54.915562+08:00",
+  "loss": 0.019281384326362363,
+  "val_rmse": 0.02514007933334344,
+  "best_rmse": 0.024233487150114443
+}

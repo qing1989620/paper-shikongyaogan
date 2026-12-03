@@ -1,0 +1,22 @@
+{
+  "method": "constant log scale fitted as the median of log scale targets over the four altered cells on the 64 ambiguity pairs in the training ledger",
+  "log_scale": -4.5568084716796875,
+  "scale_native_range": 0.01049550224006032,
+  "train_pairs": 64,
+  "test": {
+    "2004-12-28": {
+      "scale_log_mae_roi": 0.4956353281935056,
+      "scale_log_mae_ambiguous": 0.7757694177005602,
+      "ambiguity_pixels": 9125,
+      "oracle_high_mean": 0.01223401822473692,
+      "oracle_low_mean": 0.003584092599339783
+    },
+    "2005-02-14": {
+      "scale_log_mae_roi": 0.33639632041255635,
+      "scale_log_mae_ambiguous": 0.591077402881954,
+      "ambiguity_pixels": 3274,
+      "oracle_high_mean": 0.009733630627717661,
+      "oracle_low_mean": 0.00354533411640053
+    }
+  }
+}

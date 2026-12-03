@@ -1,0 +1,29 @@
+{
+  "protocol_id": "sa_stf_observation_interval_v4_3",
+  "plan_version": "v4.3",
+  "base_config": "work/configs/sa_stf_observed_change_v4_1.json",
+  "plan": "docs/SA_STF_OBSERVATION_INTERVAL_PROTOCOL_20261201.md",
+  "reference_arms": {
+    "native": "work/results/research_2026/sa_stf_observed_change_20261128/native",
+    "within_cell": "work/results/research_2026/sa_stf_supported_boundary_20261201/within_cell"
+  },
+  "arms": ["cell_interval", "tile_mean_interval"],
+  "modes": {
+    "cell_interval": "cell",
+    "tile_mean_interval": "tile_mean",
+    "intervene_mean": "tile_mean",
+    "intervene_off": "off"
+  },
+  "intervention_weights": "cell_interval",
+  "main_comparison": ["native", "cell_interval"],
+  "attribution_comparisons": [["within_cell", "cell_interval"], ["tile_mean_interval", "cell_interval"]],
+  "study": "development_retest_on_previously_viewed_dates",
+  "interval": {
+    "scale_initial": 0.02,
+    "scale_min": 0.002,
+    "scale_max": 0.10,
+    "bias_limit": 0.05,
+    "center_loss_weight": 0.10,
+    "scale_loss_weight": 0.001
+  }
+}

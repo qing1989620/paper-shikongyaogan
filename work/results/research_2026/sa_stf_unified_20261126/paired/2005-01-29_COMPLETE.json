@@ -1,0 +1,20 @@
+{
+  "rows": 1800,
+  "tiles": 120,
+  "repeats": [
+    0,
+    1,
+    2
+  ],
+  "native_protocol_sha256": [
+    "57df55ceab00b29444eca195c82d4d27195737e6d3a5533328c15e8865f82302",
+    "c07cfbb7289f061f584561ba4152fe3051edeaf247279fe0c8a15b4a7e448838"
+  ],
+  "max_equal_coarse_mean_delta": 5.364418029785156e-07,
+  "ledger_sha256": "ec3760850db2af8384f789431e67703d3c6303918f99e96af2a9134f5355fd77",
+  "protocol_sha256": "b4d17a2942f4aa5dbd486de33e232851e78dc2b60042df181952be309259a5fb",
+  "script_sha256": "c50e148e5fe36a14cdd9c9be78684a78410b0466c69f2d59a8f8902a7e4bf5eb",
+  "selection_sha256": "0191c0a79a12d627faf2106e252ae6d0d5bed8f7aee116872c51b4df53cb48b5",
+  "refiner_sha256": "fc21a999bee04b298e9688683d1c542dfe74b069c5fab3b53f01c7082ca6165a",
+  "elapsed_seconds": 468.8119999999981
+}

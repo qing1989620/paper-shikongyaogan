@@ -1,0 +1,29 @@
+{
+  "scope": "our short two-observation training pilot using the published architecture",
+  "seed": 42,
+  "train_updates": 256,
+  "train_crop": 96,
+  "batch_size": 1,
+  "train_optimizer": "Adam 1e-4",
+  "training_loss": "MAE",
+  "eval_crop": 256,
+  "inputs": [
+    "f0",
+    "c1"
+  ],
+  "test_patches": 120,
+  "test_target": "2005-01-13",
+  "max_coarse_mean_difference": 2.980232238769531e-07,
+  "runtime_seconds": 170.76599999999962,
+  "manifest_sha256": "2738a2a3ec26388d1bb2887db86d41e3b24ce7b3fecb89578938428a79a60e49",
+  "script_sha256": "27a713f438fca76de917dda7925dde7aede7fe27701b2a70a8f2d49f00b55e4c",
+  "checkpoint_sha256": "7f72bb99dfc6e6ab3a61c52ab1d586fad55399e3bd785335ab75324f1a36be42",
+  "arch_sources_sha256": {
+    "model.py": "efae54805998fdbe8e2514e572fb2b9321e7325fbf1637bcf0b63e715939c8fd",
+    "STF.py": "33392f8529f13acba6d66124e53908a66c337ff3036db04abfbf0a1093f40af1",
+    "DPU.py": "53fc023743df5afaf17af7b5d4fdd1ec31bcc574235342a6282fc9736d301482",
+    "MSSF.py": "62ec5a678bc756a4fa4460563f78b73d9020fd42bd9cfcfe13b46c4644da1da1"
+  },
+  "ledger_sha256": "c0a0a772d5b5959352dfc8403c65d1088baf4c45ad297486b5b7006946dec828",
+  "summary_sha256": "62e8df9c2cf88a62bec1f0b9939a63686a488bb95ef31b3b7523aa7b25259022"
+}

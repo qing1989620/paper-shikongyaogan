@@ -1,0 +1,78 @@
+{
+  "arm": "counterfactual",
+  "seed": 42,
+  "steps": 512,
+  "crop": 128,
+  "batch": 1,
+  "parameters": 83901827,
+  "initial_checkpoint_sha256": "19b45ad52c471931d2519daaa47a0ea8e2831754b159dbe0e61c9ce0b49ac3c8",
+  "vgg_sha256": "6c64b3138f2f4fcb3bcc4cafde11619c4f440eb1631787e93a682fd88305888a",
+  "warm_start": true,
+  "whole_denoiser_trainable": true,
+  "optimizer": "Adam",
+  "learning_rate": 1e-05,
+  "gradient_clip": 1.0,
+  "precision": "BF16 forward, FP32 weights and losses",
+  "author_warm_alignment_coefficient": 0.0001,
+  "author_vgg_coefficient": 0.01,
+  "train_triples": [
+    [
+      "2004-04-16",
+      "2004-05-02",
+      "2004-07-05"
+    ],
+    [
+      "2004-05-02",
+      "2004-07-05",
+      "2004-08-06"
+    ],
+    [
+      "2004-07-05",
+      "2004-08-06",
+      "2004-08-22"
+    ],
+    [
+      "2004-08-06",
+      "2004-08-22",
+      "2004-10-25"
+    ],
+    [
+      "2004-08-22",
+      "2004-10-25",
+      "2004-11-26"
+    ],
+    [
+      "2004-10-25",
+      "2004-11-26",
+      "2005-03-02"
+    ],
+    [
+      "2004-11-26",
+      "2005-03-02",
+      "2005-04-03"
+    ]
+  ],
+  "raw_sha256": {
+    "work/data/raw/LGC/Landsat/2004_107_Apr16/20040416_TM.int": "e510d2c41a5eae9cf60ea08acec3c7517b5fe1feb59da242677e1759e34d6faa",
+    "work/data/raw/LGC/Landsat/2004_123_May02/20040502_TM.int": "c1fef00bd8d7cf4287688b580e8f96fe929608e7e77d31d2e4d8981c33f17f57",
+    "work/data/raw/LGC/Landsat/2004_187_Jul05/20040705_TM.int": "a913349223657bd8c80bf19f4ca3d4a21fe16d548cf0e9ec20521a1e66637c69",
+    "work/data/raw/LGC/MODIS/2004_107_Apr16/MOD09GA_A2004107.sur_refl.int": "70032d6346e5f0e2e4ed24bec513ac4bfc28004978e076e4fa900d5272c170f0",
+    "work/data/raw/LGC/MODIS/2004_123_May02/MOD09GA_A2004123.sur_refl.int": "ac1cfab0a35d1790c6712fe231e9e6141fb97101c56bd77a9465e5204475d0cc",
+    "work/data/raw/LGC/MODIS/2004_187_Jul05/MOD09GA_A2004187.sur_refl.int": "8856ff28a4c7773273418fcfb3d55edcd3342ce92de84d76418b23101e60c211",
+    "work/data/raw/LGC/Landsat/2004_219_Aug06/20040806_TM.int": "0e3671d51f90259d71261a0d3baa1a22fc16f52126ea7bc9dfa68b453d6919c1",
+    "work/data/raw/LGC/MODIS/2004_219_Aug06/MOD09GA_A2004219.sur_refl.int": "770f695af47c829d3ca5decd00db0bc3f4ed07af518c887015166891096e4a00",
+    "work/data/raw/LGC/Landsat/2004_235_Aug22/20040822_TM.int": "d3d279ffaed64a4d246559e9149b4d0fdfd508fa4ccf9424bd0429f96a367622",
+    "work/data/raw/LGC/MODIS/2004_235_Aug22/MOD09GA_A2004235.sur_refl.int": "6198c8acd1f48f7538a1f8c1f239171feb90c1ecd50f0a083fc4d82916a5b764",
+    "work/data/raw/LGC/Landsat/2004_299_Oct25/20041025_TM.int": "e18f6c40d2c406fc4e5f66bf4d5e3e25ba7e2df133c71c5c24f0c3233ea32135",
+    "work/data/raw/LGC/MODIS/2004_299_Oct25/MOD09GA_A2004299.sur_refl.int": "34e2cde26e88c266be9fa8446790687b7e8fa199e6f7d99427086d5deebff13a",
+    "work/data/raw/LGC/Landsat/2004_331_Nov26/20041126_TM.int": "c0b3f0be977c1d4b416d0f604bf26eb0c4905bfac6ef14db5e6e5fe5efd7ac78",
+    "work/data/raw/LGC/MODIS/2004_331_Nov26/MOD09GA_A2004331.sur_refl.int": "2ff0f28356b8fb577e91780d0d474ff932f621fd18bf0b6a12832dd97229dc3c",
+    "work/data/raw/LGC/Landsat/2005_061_Mar02/20050302_TM.int": "be5bd10b0870bec779724b3c5986e4181fda83411411066103f96272669ba387",
+    "work/data/raw/LGC/MODIS/2005_061_Mar02/MOD09GA_A2005061.sur_refl.int": "49b540409e03c331c8d1d1e610da66fe3afebe7e4271a32d9763fd5a97919439",
+    "work/data/raw/LGC/Landsat/2005_093_Apr03/20050403_TM.int": "287c83b0ec0b4e509818aa7f394af65c1ec8a9d38dd5385130bff5d4dab75ae0",
+    "work/data/raw/LGC/MODIS/2005_093_Apr03/MOD09GA_A2005093.sur_refl.int": "12f719b33246d03a05010fd6520ed6adc5b3d001edc74df7557ed7d557b47d82"
+  },
+  "plan_sha256": "7137bada6436d001943c1d56f1d861288672d39d97cd03e07b98514167501e89",
+  "code_sha256": "972fed3a5e132bea404315dd36393d027b7863d6e63d036102fa2d608414ab21",
+  "module_sha256": "851c0f94d0b88f5ff5eed856033893c54948010c5d5b512fa24110b857c77cc5"
+}

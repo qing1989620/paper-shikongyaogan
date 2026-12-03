@@ -1,0 +1,50 @@
+{
+  "archived_at": "2026-12-03T23:49:19+08:00",
+  "source": "work/results/research_2026/sa_stf_observation_interval_20261202",
+  "protocol_id": "sa_stf_observation_interval_v4_3",
+  "completed_cst": "2026-12-03T22:23:28.151267+08:00",
+  "queue_finished_cst": "2026-12-03T22:23:35+08:00",
+  "queue_stages": 18,
+  "seed": 42,
+  "acceptance": "not_passed",
+  "recorded_metric_counts": {
+    "improved": 6,
+    "declined": 12,
+    "equal": 0,
+    "undefined": 0
+  },
+  "paired_draws": {
+    "native/val": 738,
+    "within_cell/val": 738,
+    "cell_interval/val": 738,
+    "tile_mean_interval/val": 738,
+    "intervene_mean/val": 738,
+    "intervene_off/val": 738,
+    "native/test": 864,
+    "within_cell/test": 864,
+    "cell_interval/test": 864,
+    "tile_mean_interval/test": 864
+  },
+  "packages": {
+    "SA_STF_v4_3_experiment_records.zip": {
+      "count": 148,
+      "bytes": 3042779,
+      "sha256": "49dc1f90fa3b21adcdd8c45a14facb0f49981d25e9e68c61e45eb1bb6b595852",
+      "local_path": "archive/snapshots/2026-12-03_sa_stf_v4_3/SA_STF_v4_3_experiment_records.zip"
+    },
+    "SA_STF_v4_3_cell_interval_checkpoints.zip": {
+      "count": 2,
+      "bytes": 1343617747,
+      "sha256": "d35e5ffc60476ebe8d151f140295c3a25bb21411321dd29f9ce65a7214a697a6",
+      "local_path": "archive/packages/2026-12-03_sa_stf_v4_3_checkpoints/SA_STF_v4_3_cell_interval_checkpoints.zip"
+    },
+    "SA_STF_v4_3_tile_mean_interval_checkpoints.zip": {
+      "count": 2,
+      "bytes": 1343617777,
+      "sha256": "e0773745b1fe4df76fd37929df0a11b5e2507625f509e090ed551ea6b36091e1",
+      "local_path": "archive/packages/2026-12-03_sa_stf_v4_3_checkpoints/SA_STF_v4_3_tile_mean_interval_checkpoints.zip"
+    }
+  },
+  "hpc_export_sha256": "729ce1c3fdb909a7d12cdca9a116f9f33a435e910287b8c9c1d9beb041c28170",
+  "verified": true
+}

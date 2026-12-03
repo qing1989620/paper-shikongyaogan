@@ -1,0 +1,13 @@
+{
+  "tiles": 24,
+  "patched_calls": 5,
+  "first_four_strength": 0.25,
+  "last_strength": 1.0,
+  "native_protocol_sha256": "8ea8a1babe47145efe6540435dfbffe457afd7c0bc1a29e36591c1ffa3e9c601",
+  "checkpoint_sha256": "19b45ad52c471931d2519daaa47a0ea8e2831754b159dbe0e61c9ce0b49ac3c8",
+  "per_tile_sha256": "2ff865d9873301ffe1ef7eb5043750d03b2b7cd4eed8ff329ed879f579f8f906",
+  "nfe": 50,
+  "unmodified_first_tile_exact": true,
+  "script_sha256": "159d089f4fb1cb103a20e8104202030941b6a3029a089e3115f9650374e18c04",
+  "refinement_sha256": "fc21a999bee04b298e9688683d1c542dfe74b069c5fab3b53f01c7082ca6165a"
+}

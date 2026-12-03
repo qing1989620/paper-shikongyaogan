@@ -1,0 +1,12 @@
+{
+  "arm": "split_event_l1",
+  "epoch": 12,
+  "epochs": 12,
+  "tiles_seen_this_epoch": 1494,
+  "tiles_per_epoch": 1494,
+  "optimizer_updates": 4488,
+  "mean_loss": 0.04263868669130237,
+  "peak_allocated_mib": 2041.62744140625,
+  "elapsed_s_this_process": 8633.484000000011,
+  "updated_cst": "2026-11-28T08:16:36.350763+08:00"
+}

@@ -1,0 +1,14 @@
+{
+  "scope": "full",
+  "draws": 738,
+  "modes": [
+    "full",
+    "deep_off",
+    "decoder_off",
+    "terminal_amplitude",
+    "terminal_shifted"
+  ],
+  "ledger_sha256": "a9f75ac9be2b141b44ae7d5c1899bb097ffe69184bcd5852b630f6661e5bc8ad",
+  "summary_sha256": "a3ede5ca346a414cb8a6821d53af7e87fcddc2ec2902de3022609aa8634722b6",
+  "completed_cst": "2026-12-01T14:44:05.842932+08:00"
+}

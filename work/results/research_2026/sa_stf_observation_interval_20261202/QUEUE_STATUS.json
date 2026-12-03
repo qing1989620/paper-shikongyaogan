@@ -1,0 +1,30 @@
+{
+  "state": "complete",
+  "stage": null,
+  "supervisor_pid": 4552,
+  "worker_pid": null,
+  "updated_cst": "2026-12-03T22:23:35+08:00",
+  "completed_stages": [
+    "data",
+    "preflight_cell_interval",
+    "preflight_tile_mean_interval",
+    "baseline_preflight",
+    "train_cell_interval",
+    "train_tile_mean_interval",
+    "val_native",
+    "val_within_cell",
+    "val_cell_interval",
+    "val_tile_mean_interval",
+    "calibrate",
+    "intervene_mean",
+    "intervene_off",
+    "test_native",
+    "test_within_cell",
+    "test_cell_interval",
+    "test_tile_mean_interval",
+    "summarize"
+  ],
+  "total_stages": 18,
+  "health_interval_seconds": 7200,
+  "free_disk_gib": 483345.2
+}

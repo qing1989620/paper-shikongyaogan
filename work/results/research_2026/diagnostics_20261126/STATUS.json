@@ -1,0 +1,8 @@
+{
+  "state": "complete_and_paused",
+  "checked_cst": "2026-11-26T19:36:40.2017442+08:00",
+  "active_experiment_workers": 0,
+  "previous_training_queue": "paused",
+  "flood_predictions": 1080,
+  "i10_predictions": 3600
+}
