@@ -11,8 +11,14 @@ from statistics import fmean
 
 ROOT = Path(__file__).resolve().parents[1]
 CHECKPOINTS = {
-    "base": ("replicate_base_seed42_v1", "27f34bc6103417a0d3ef19911dbb1d1116b67ebc3b50f288539ca2c7e05c7e8a"),
-    "i10_unmixing": ("replicate_i10_unmixing_seed42_v1", "d118d2ad159b1852bf13da61e5e7f7f7dc720730ffa26e99cb7e90bb16d1861a"),
+    42: {
+        "base": (32, "27f34bc6103417a0d3ef19911dbb1d1116b67ebc3b50f288539ca2c7e05c7e8a"),
+        "i10_unmixing": (32, "d118d2ad159b1852bf13da61e5e7f7f7dc720730ffa26e99cb7e90bb16d1861a"),
+    },
+    123: {
+        "base": (23, "0aa71779d6fe60a8ddfb93ae73dab8d896f23a4fb698a8403f8375d6b8406fda"),
+        "i10_unmixing": (15, "a4b0eec6f2adb77acbd1387e5e6969407a145377580fad46a9fbf3d2250dd5b6"),
+    },
 }
 MANIFEST = ROOT / "work/configs/screening_2026/manifest_lgc_frozen.csv"
 MANIFEST_SHA256 = "2738a2a3ec26388d1bb2887db86d41e3b24ce7b3fecb89578938428a79a60e49"
@@ -55,6 +61,7 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--patches", type=int, default=24)
     parser.add_argument("--repeats", type=int, choices=(1, 2, 3), default=1)
+    parser.add_argument("--seed", type=int, choices=tuple(CHECKPOINTS), default=42)
     parser.add_argument("--device", choices=("auto", "cuda", "cpu"), default="auto")
     parser.add_argument("--out", type=Path, required=True)
     args = parser.parse_args()
@@ -85,13 +92,15 @@ def main() -> None:
     torch.backends.cudnn.allow_tf32 = False
     torch.use_deterministic_algorithms(True, warn_only=True)
     models = {}
-    for method, (directory, stamp) in CHECKPOINTS.items():
+    checkpoints = CHECKPOINTS[args.seed]
+    for method, (epoch, stamp) in checkpoints.items():
+        directory = f"replicate_{method}_seed{args.seed}_v1"
         path = run_root / directory / "best.pth"
         require_digest(path, stamp)
         saved = torch.load(path, map_location="cpu", weights_only=True)
-        if (saved["method"], saved["seed"], saved["epoch"]) != (method, 42, 32):
+        if (saved["method"], saved["seed"], saved["epoch"]) != (method, args.seed, epoch):
             raise ValueError(f"Unexpected trained weights: {path}")
-        model = ResearchModel(method, 42)
+        model = ResearchModel(method, args.seed)
         model.load_state_dict(saved["model"], strict=True)
         models[method] = model.eval().to(device)
     base, i10 = models["base"], models["i10_unmixing"]
@@ -159,17 +168,24 @@ def main() -> None:
                 seed = stable_seed(key, repeat)
                 rng = torch.Generator(device=device).manual_seed(seed)
                 noise = torch.randn(obs["f0"].shape, generator=rng, device=device)
-                for mode, (model, cond) in zip(MODES, prepared, strict=True):
-                    pred = model.predict(cond, noise, t).clamp(-1, 1)
+                predictions = {
+                    mode: model.predict(cond, noise, t).clamp(-1, 1)
+                    for mode, (model, cond) in zip(MODES, prepared, strict=True)
+                }
+                for mode, pred in predictions.items():
                     if index == repeat == 0 and mode in ("base", "i10_full"):
+                        model = base if mode == "base" else i10
                         torch.testing.assert_close(pred, sample(model, obs, alpha, seed))
                     scores = compute_metrics(from_minus_one_one(pred[0].permute(1, 2, 0).cpu().numpy()),
                                              gt, ergas_ratio=1 / 16)
+                    difference = (pred - predictions["i10_full"]) * 0.5
                     rows.append({
                         "key": key, "target_date": batch["date"][0], "repeat": repeat, "noise_seed": seed,
                         "mode": mode, "rmse": float(((pred - truth) * .5).square().mean().sqrt()),
                         "sam_rad": scores["sam_rad"], "ssim": scores["ssim"],
                         "ergas": scores["ergas"], "cc": scores["cc"],
+                        "prediction_rms_minus_i10_full": float(difference.square().mean().sqrt()),
+                        "prediction_max_abs_minus_i10_full": float(difference.abs().max()),
                     })
             print(f"{index+1}/{len(selected)} {key}", flush=True)
 
@@ -188,10 +204,12 @@ def main() -> None:
     write_rows(out / "conditions.csv", conditions)
     atomic_json(out / "probe_report.json", {
         "scope": "fixed-checkpoint interventions on exposed LGC development validation",
-        "training": False, "checkpoint_seed": 42, "checkpoint_epoch": 32, "n_patches": len(selected),
+        "training": False, "checkpoint_seed": args.seed, "checkpoint_epoch": checkpoints["i10_unmixing"][0],
+        "checkpoint_epochs_by_model": {mode: value[0] for mode, value in checkpoints.items()},
+        "n_patches": len(selected),
         "noise_repeats": args.repeats, "sampler_steps": 1, "pytorch": torch.__version__, "device": device,
         "manifest_sha256": MANIFEST_SHA256,
-        "checkpoint_sha256": {mode: value[1] for mode, value in CHECKPOINTS.items()},
+        "checkpoint_sha256": {mode: value[1] for mode, value in checkpoints.items()},
         "results": summary,
     })
     print(out / "probe_report.json", flush=True)
